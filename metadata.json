@@ -1,0 +1,6 @@
+{
+  "name": "রূপকথা | Rupkotha Exclusive 3-Piece Boutique",
+  "description": "প্রিমিয়াম লন, অর্গানজা, বুটিক সিল্ক এবং সুতি কাপড়ে নিপুণ হাতের কাজের এক্সক্লুসিভ থ্রি-পিস বুটিক।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

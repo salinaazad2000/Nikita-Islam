@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-nikita-gold: #C9A24D;
+  --color-nikita-gold-dark: #A68232;
+  --color-nikita-magenta: #9D174D;
+  --color-nikita-magenta-light: #B51763;
+  --color-nikita-plum: #3B0D44;
+  --color-nikita-ink: #26112C;
+  --color-nikita-purple-soft: #F6F0FA;
+  --color-nikita-purple-border: #E8DCF2;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF7FC;
+    color: #26112C;
+  }
+
+  .font-display {
+    font-family: var(--font-serif);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.nikita-soft-gradient {
+  background: linear-gradient(135deg, #FAF7FC 0%, #F2E8F9 52%, #FBF3F7 100%);
+}
+
+.nikita-royal-gradient {
+  background: linear-gradient(135deg, #3B0D44 0%, #6D1453 55%, #9D174D 100%);
+}
+
+.nikita-gold-line {
+  background: linear-gradient(90deg, rgba(201, 162, 77, 0) 0%, #C9A24D 50%, rgba(201, 162, 77, 0) 100%);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F6F0FA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8C5E8;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9D174D;
+}
+
+/* Print optimization for NIKITA Order Invoices & Analytics Reports */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-surface {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}
